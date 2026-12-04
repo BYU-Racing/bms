@@ -2673,16 +2673,6 @@
 	)
 	(wire
 		(pts
-			(xy 154.94 120.65) (xy 154.94 105.41)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "03e8dd31-1028-4633-bd79-5645ae55ed6d")
-	)
-	(wire
-		(pts
 			(xy 80.01 111.76) (xy 81.28 111.76)
 		)
 		(stroke
@@ -2703,7 +2693,7 @@
 	)
 	(wire
 		(pts
-			(xy 161.29 107.95) (xy 187.96 107.95)
+			(xy 151.13 107.95) (xy 187.96 107.95)
 		)
 		(stroke
 			(width 0)
@@ -2713,7 +2703,7 @@
 	)
 	(wire
 		(pts
-			(xy 161.29 92.71) (xy 187.96 92.71)
+			(xy 151.13 92.71) (xy 187.96 92.71)
 		)
 		(stroke
 			(width 0)
@@ -2923,16 +2913,6 @@
 	)
 	(wire
 		(pts
-			(xy 161.29 107.95) (xy 161.29 125.73)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7a8371cf-3b8f-4833-b3e5-57d8ff3b582f")
-	)
-	(wire
-		(pts
 			(xy 109.22 67.31) (xy 113.03 67.31)
 		)
 		(stroke
@@ -2973,23 +2953,13 @@
 	)
 	(wire
 		(pts
-			(xy 154.94 105.41) (xy 187.96 105.41)
+			(xy 151.13 105.41) (xy 187.96 105.41)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "99d02402-9c10-405b-8c84-3ae4ca653ffe")
-	)
-	(wire
-		(pts
-			(xy 161.29 67.31) (xy 161.29 92.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9d959d14-b2a2-4fe2-b5d8-d5fb6224073d")
 	)
 	(wire
 		(pts
@@ -3093,7 +3063,7 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 95.25) (xy 154.94 95.25)
+			(xy 187.96 95.25) (xy 151.13 95.25)
 		)
 		(stroke
 			(width 0)
@@ -3120,16 +3090,6 @@
 			(type default)
 		)
 		(uuid "db34a861-5a02-42df-9ebb-0337f3feebc2")
-	)
-	(wire
-		(pts
-			(xy 154.94 72.39) (xy 154.94 95.25)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e06c9c5b-07c0-470b-99a1-fc4becb364a8")
 	)
 	(wire
 		(pts
@@ -3171,26 +3131,6 @@
 		)
 		(uuid "fc3967da-0265-485c-b80d-c352a8404595")
 	)
-	(label "OUTPUT_isoSPI.D+"
-		(at 228.6 120.65 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "032f09ee-9f8b-4f1d-85e4-ae00b04d39a6")
-	)
-	(label "INPUT_isoSPI.D-"
-		(at 228.6 118.11 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "188c127e-6be6-4edd-824e-a3920d6e4a68")
-	)
 	(label "SPI2.MISO"
 		(at 246.38 40.64 180)
 		(effects
@@ -3221,6 +3161,16 @@
 		)
 		(uuid "370daec5-0ffa-41c5-80e5-7423421f0aae")
 	)
+	(label "isoSPI_2.D+"
+		(at 151.13 92.71 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3ff0b71b-2cc6-4046-97c6-e8fb92b6d29a")
+	)
 	(label "SPI2.MOSI"
 		(at 71.12 114.3 0)
 		(effects
@@ -3231,16 +3181,6 @@
 		)
 		(uuid "441bc8cb-6dc8-4acb-a62c-2e93528af917")
 	)
-	(label "INPUT_isoSPI.D+"
-		(at 228.6 115.57 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "4aef80b9-f903-49a0-8949-9aabf8b55287")
-	)
 	(label "isoSPI_2.D+"
 		(at 142.24 120.65 0)
 		(effects
@@ -3250,6 +3190,16 @@
 			(justify left bottom)
 		)
 		(uuid "60ef935e-1534-4d2e-96d3-24ae584504c3")
+	)
+	(label "isoSPI.D+"
+		(at 151.13 105.41 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6cfdafbf-d799-41c8-9168-7f77ec6ef30e")
 	)
 	(label "OUTPUT_isoSPI.D+"
 		(at 256.54 105.41 180)
@@ -3271,6 +3221,16 @@
 		)
 		(uuid "74cf7224-59bf-4ce6-ba29-b7f3ceebed55")
 	)
+	(label "OUTPUT_isoSPI.D-"
+		(at 228.6 123.19 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7631c38d-abf0-44b2-854f-7bb44b80ff0d")
+	)
 	(label "SPI2.SCK"
 		(at 71.12 119.38 0)
 		(effects
@@ -3280,6 +3240,16 @@
 			(justify left bottom)
 		)
 		(uuid "7f15345b-d418-46ea-80b4-1eb1f6780468")
+	)
+	(label "INPUT_isoSPI.D-"
+		(at 228.6 118.11 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "85022c64-b861-4bdd-b66b-64ef0b19c98d")
 	)
 	(label "INPUT_isoSPI.D+"
 		(at 256.54 92.71 180)
@@ -3311,6 +3281,16 @@
 		)
 		(uuid "c3905871-6fd8-40c5-91dd-d644ef7b618c")
 	)
+	(label "INPUT_isoSPI.D+"
+		(at 228.6 115.57 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "cec231b8-e5c6-4d07-ae82-bbf4d8149fc7")
+	)
 	(label "isoSPI.D-"
 		(at 148.59 72.39 0)
 		(effects
@@ -3320,16 +3300,6 @@
 			(justify left bottom)
 		)
 		(uuid "cef87e3c-ae48-454b-baba-608c645da271")
-	)
-	(label "OUTPUT_isoSPI.D-"
-		(at 228.6 123.19 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "d11c5a77-bcf2-4750-9065-fbf645472187")
 	)
 	(label "SPI2.MOSI"
 		(at 71.12 60.96 0)
@@ -3341,6 +3311,16 @@
 		)
 		(uuid "e490056a-3fae-4d0e-8b92-f97e9dee2e80")
 	)
+	(label "OUTPUT_isoSPI.D+"
+		(at 228.6 120.65 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "eea45705-dd20-42c8-88ef-c39c0e4b2010")
+	)
 	(label "SPI2.MISO"
 		(at 71.12 116.84 0)
 		(effects
@@ -3350,6 +3330,26 @@
 			(justify left bottom)
 		)
 		(uuid "f3797c8b-1ae0-46f1-b0cc-93901999657b")
+	)
+	(label "isoSPI.D-"
+		(at 151.13 107.95 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f4ce9637-c90e-4dae-b55c-ccd93db56c44")
+	)
+	(label "isoSPI_2.D-"
+		(at 151.13 95.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f9e6f63f-ca73-4cec-962b-637244a39c60")
 	)
 	(label "isoSPI_2.D-"
 		(at 142.24 125.73 0)

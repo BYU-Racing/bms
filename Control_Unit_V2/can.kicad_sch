@@ -1884,7 +1884,7 @@
 		)
 		(uuid "fdc674f1-8090-4838-81b8-b5f1ad79b2da")
 	)
-	(label "CAN.2-"
+	(label "CAN.3-"
 		(at 173.99 142.24 0)
 		(effects
 			(font
@@ -1904,7 +1904,7 @@
 		)
 		(uuid "51b0822e-a118-4f9e-863f-2c8561f011db")
 	)
-	(label "CAN.2+"
+	(label "CAN.3+"
 		(at 173.99 139.7 0)
 		(effects
 			(font
@@ -2009,6 +2009,17 @@
 			(justify right)
 		)
 		(uuid "8a79da54-ae81-46d4-ac29-0f0346d69db5")
+	)
+	(hierarchical_label "CAN{3+ 3-}"
+		(shape input)
+		(at 2.8448 3.3496 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "9e5adc57-fdfb-47dc-9070-5bf0c50c2d27")
 	)
 	(hierarchical_label "CAN2_TX"
 		(shape input)

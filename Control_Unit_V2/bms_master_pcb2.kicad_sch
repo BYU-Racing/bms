@@ -5667,6 +5667,16 @@
 	)
 	(wire
 		(pts
+			(xy 186.69 119.38) (xy 200.66 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "096af047-924b-4745-a0ee-699b4e17e60b")
+	)
+	(wire
+		(pts
 			(xy 227.33 34.29) (xy 229.87 34.29)
 		)
 		(stroke
@@ -5787,6 +5797,16 @@
 	)
 	(wire
 		(pts
+			(xy 186.69 116.84) (xy 200.66 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2c74491e-3e32-4f37-b3bf-1f83dca4771d")
+	)
+	(wire
+		(pts
 			(xy 186.69 85.09) (xy 203.2 85.09)
 		)
 		(stroke
@@ -5834,6 +5854,16 @@
 			(type default)
 		)
 		(uuid "31cfda8a-e2ad-4979-917c-6dafa0496b03")
+	)
+	(bus
+		(pts
+			(xy 176.53 119.38) (xy 186.69 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "31d4b2d8-4113-4c6a-a758-651937d93897")
 	)
 	(wire
 		(pts
@@ -6104,6 +6134,16 @@
 			(type default)
 		)
 		(uuid "613b8036-3e01-48ce-895a-e92a42c18e04")
+	)
+	(bus
+		(pts
+			(xy 186.69 116.84) (xy 186.69 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6340bbcc-e2ec-4edd-aaa1-7fbde33b25f4")
 	)
 	(wire
 		(pts
@@ -7135,6 +7175,16 @@
 		)
 		(uuid "36d2aff1-7060-43b4-b562-784015b65691")
 	)
+	(label "GPIO_5"
+		(at 62.23 92.71 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3817c77a-dba5-4ea1-a5e6-ba6619110298")
+	)
 	(label "QSPI.CLK"
 		(at 139.7 33.02 0)
 		(effects
@@ -7255,16 +7305,6 @@
 		)
 		(uuid "547f5279-8fa2-4e79-8df1-259d1b076896")
 	)
-	(label "GPIO_5"
-		(at 62.23 95.25 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "5d63018b-ab46-43b9-8e47-8a649c4cc9de")
-	)
 	(label "GPIO_2"
 		(at 62.23 87.63 0)
 		(effects
@@ -7304,16 +7344,6 @@
 			(justify left bottom)
 		)
 		(uuid "6720edcb-a446-4f86-86a5-fa2a8818235b")
-	)
-	(label "GPIO_4"
-		(at 62.23 92.71 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "69d403f0-1c76-4121-af82-70d58745e282")
 	)
 	(label "BOOT0"
 		(at 168.91 175.26 180)
@@ -7725,6 +7755,16 @@
 		)
 		(uuid "b794ba08-ab71-45c1-abbd-30f8dd4e87f4")
 	)
+	(label "CAN.3+"
+		(at 198.12 116.84 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "b853e64d-9553-40a9-82d0-bf9ec2f24dfe")
+	)
 	(label "BOOT_IND"
 		(at 119.38 64.77 180)
 		(effects
@@ -7814,6 +7854,16 @@
 			(justify right bottom)
 		)
 		(uuid "d4a68e5d-fb8d-43d5-a8e1-5bc3c730cefb")
+	)
+	(label "GPIO_4"
+		(at 62.23 95.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d715ba5f-1059-4afc-8121-47743ce06738")
 	)
 	(label "SWO"
 		(at 250.19 34.29 180)
@@ -7944,6 +7994,16 @@
 			(justify right bottom)
 		)
 		(uuid "f8e15c03-f3de-43c6-9e69-da03a323850d")
+	)
+	(label "CAN.3-"
+		(at 198.12 119.38 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "ffd755b5-272a-4df1-b2a7-9e9a623995ae")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -12713,6 +12773,16 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+		(pin "CAN{3+ 3-}" input
+			(at 176.53 119.38 0)
+			(uuid "781c5777-87f8-4a36-a739-8d33223a869e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 		(instances
