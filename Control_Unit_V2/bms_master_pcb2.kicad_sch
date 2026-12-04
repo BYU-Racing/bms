@@ -275,6 +275,351 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Connector:Conn_01x06_Pin"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x06_Pin"
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x06, script generated"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x06_Pin_1_1"
+				(rectangle
+					(start 0.8636 5.207)
+					(end 0 4.953)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 -4.953)
+					(end 0 -5.207)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 -7.493)
+					(end 0 -7.747)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 5.08) (xy 0.8636 5.08)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 2.54) (xy 0.8636 2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy 0.8636 0)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -2.54) (xy 0.8636 -2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -5.08) (xy 0.8636 -5.08)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -7.62) (xy 0.8636 -7.62)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 5.08 5.08 180)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 2.54 180)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -2.54 180)
+					(length 3.81)
+					(name "Pin_4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -5.08 180)
+					(length 3.81)
+					(name "Pin_5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -7.62 180)
+					(length 3.81)
+					(name "Pin_6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Connector:Conn_01x07_Pin"
 			(pin_names
 				(offset 1.016)
@@ -4889,7 +5234,7 @@
 	)
 	(text "H"
 		(exclude_from_sim no)
-		(at 190.5 113.03 0)
+		(at 190.5 120.65 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4899,7 +5244,7 @@
 	)
 	(text "L"
 		(exclude_from_sim no)
-		(at 190.5 116.078 0)
+		(at 190.5 123.698 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4909,7 +5254,7 @@
 	)
 	(text "L"
 		(exclude_from_sim no)
-		(at 190.5 120.65 0)
+		(at 190.5 128.27 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4919,7 +5264,7 @@
 	)
 	(text "H"
 		(exclude_from_sim no)
-		(at 190.246 118.364 0)
+		(at 190.246 125.984 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5089,7 +5434,7 @@
 		(uuid "32925f01-fb2b-4699-9f44-f5956066b843")
 	)
 	(bus_entry
-		(at 189.23 116.84)
+		(at 189.23 124.46)
 		(size -2.54 2.54)
 		(stroke
 			(width 0)
@@ -5098,7 +5443,7 @@
 		(uuid "38e10082-a709-4ee2-a3a4-30b4acb26577")
 	)
 	(bus_entry
-		(at 186.69 121.92)
+		(at 186.69 129.54)
 		(size 2.54 -2.54)
 		(stroke
 			(width 0)
@@ -5224,7 +5569,7 @@
 		(uuid "daf86da4-a3ac-4a22-ac2f-6bcc11638680")
 	)
 	(bus_entry
-		(at 186.69 124.46)
+		(at 186.69 132.08)
 		(size 2.54 -2.54)
 		(stroke
 			(width 0)
@@ -5233,7 +5578,7 @@
 		(uuid "db183ff9-645b-47f5-9d3b-c07ca9062da7")
 	)
 	(bus_entry
-		(at 189.23 114.3)
+		(at 189.23 121.92)
 		(size -2.54 2.54)
 		(stroke
 			(width 0)
@@ -5302,7 +5647,7 @@
 	)
 	(bus
 		(pts
-			(xy 176.53 124.46) (xy 186.69 124.46)
+			(xy 176.53 132.08) (xy 186.69 132.08)
 		)
 		(stroke
 			(width 0)
@@ -5362,7 +5707,7 @@
 	)
 	(bus
 		(pts
-			(xy 176.53 116.84) (xy 186.69 116.84)
+			(xy 176.53 124.46) (xy 186.69 124.46)
 		)
 		(stroke
 			(width 0)
@@ -5432,7 +5777,7 @@
 	)
 	(wire
 		(pts
-			(xy 189.23 119.38) (xy 200.66 119.38)
+			(xy 189.23 127) (xy 200.66 127)
 		)
 		(stroke
 			(width 0)
@@ -5602,7 +5947,7 @@
 	)
 	(wire
 		(pts
-			(xy 189.23 116.84) (xy 200.66 116.84)
+			(xy 189.23 124.46) (xy 200.66 124.46)
 		)
 		(stroke
 			(width 0)
@@ -5842,7 +6187,7 @@
 	)
 	(bus
 		(pts
-			(xy 186.69 116.84) (xy 186.69 119.38)
+			(xy 186.69 124.46) (xy 186.69 127)
 		)
 		(stroke
 			(width 0)
@@ -5982,7 +6327,7 @@
 	)
 	(bus
 		(pts
-			(xy 186.69 121.92) (xy 186.69 124.46)
+			(xy 186.69 129.54) (xy 186.69 132.08)
 		)
 		(stroke
 			(width 0)
@@ -6012,7 +6357,7 @@
 	)
 	(wire
 		(pts
-			(xy 189.23 121.92) (xy 200.66 121.92)
+			(xy 189.23 129.54) (xy 200.66 129.54)
 		)
 		(stroke
 			(width 0)
@@ -6272,7 +6617,7 @@
 	)
 	(wire
 		(pts
-			(xy 189.23 114.3) (xy 200.66 114.3)
+			(xy 189.23 121.92) (xy 200.66 121.92)
 		)
 		(stroke
 			(width 0)
@@ -6671,7 +7016,7 @@
 		(uuid "07932a7a-32f0-4294-ad82-0c4af4622ef8")
 	)
 	(label "CAN.2+"
-		(at 191.77 114.3 0)
+		(at 191.77 121.92 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6771,7 +7116,7 @@
 		(uuid "2f86d77f-7e36-440a-b279-9ba79cbc298e")
 	)
 	(label "CAN.1+"
-		(at 191.77 119.38 0)
+		(at 191.77 127 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7201,7 +7546,7 @@
 		(uuid "8e7040dd-50e6-4794-99b3-0bb57b7288ec")
 	)
 	(label "CAN.2-"
-		(at 191.77 116.84 0)
+		(at 191.77 124.46 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7491,7 +7836,7 @@
 		(uuid "dd09cd15-7ee1-4ca9-8dd1-8548506794b3")
 	)
 	(label "CAN.1-"
-		(at 191.77 121.92 0)
+		(at 191.77 129.54 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8643,6 +8988,100 @@
 			(project "bms_master_pcb2"
 				(path "/0a27bee4-f141-44d7-ad0a-0c451f923c0b"
 					(reference "C112")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x06_Pin")
+		(at 205.74 124.46 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "275e40d6-9112-4cdb-93b5-3166a0530d15")
+		(property "Reference" "J106"
+			(at 207.01 121.9199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "Conn_01x06_Pin"
+			(at 207.01 124.4599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Connector_Molex:Molex_Micro-Fit_3.0_43650-0615_1x06_P3.00mm_Vertical"
+			(at 205.74 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 205.74 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x06, script generated"
+			(at 205.74 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "4"
+			(uuid "aee89d3e-8b5f-4f94-abcc-079990251a88")
+		)
+		(pin "1"
+			(uuid "9ddebbcf-ebad-493c-9a8f-94d90d61181b")
+		)
+		(pin "5"
+			(uuid "753058ea-0314-4011-afa8-1f15d086fb43")
+		)
+		(pin "2"
+			(uuid "eb5411c0-e146-4b2c-b8f5-99dcf59f86d1")
+		)
+		(pin "3"
+			(uuid "d5c983e0-04b4-464e-8a4b-07b1759003c0")
+		)
+		(pin "6"
+			(uuid "cd54f4d9-d1d5-402b-b0ca-8cba5236ece2")
+		)
+		(instances
+			(project "bms_master_pcb2"
+				(path "/0a27bee4-f141-44d7-ad0a-0c451f923c0b"
+					(reference "J106")
 					(unit 1)
 				)
 			)
@@ -11747,93 +12186,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:Conn_01x04_Pin")
-		(at 205.74 119.38 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f6aa21a5-bf22-4c61-926a-a6707874d633")
-		(property "Reference" "J101"
-			(at 207.01 116.84 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "CAN Connector"
-			(at 207.01 119.38 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Connector_Molex:Molex_Micro-Fit_3.0_43650-0415_1x04_P3.00mm_Vertical"
-			(at 205.74 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 205.74 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x04, script generated"
-			(at 205.74 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "7bfc9582-579e-4de6-8f99-aade3704a22c")
-		)
-		(pin "4"
-			(uuid "0e1c5c50-2006-4d5a-b66a-40d5f9991aa9")
-		)
-		(pin "1"
-			(uuid "2248ecf9-1c11-4818-aebc-4a62c447f6d0")
-		)
-		(pin "3"
-			(uuid "547521d8-4a17-4864-8871-c51b32a5a756")
-		)
-		(instances
-			(project "bms_master_pcb2"
-				(path "/0a27bee4-f141-44d7-ad0a-0c451f923c0b"
-					(reference "J101")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+3.3V")
 		(at 29.21 59.69 0)
 		(unit 1)
@@ -12284,7 +12636,7 @@
 			)
 		)
 		(pin "CAN{1+ 1-}" input
-			(at 176.53 124.46 0)
+			(at 176.53 132.08 0)
 			(uuid "d4114d52-c373-4379-977e-306f4ae8ea10")
 			(effects
 				(font
@@ -12294,7 +12646,7 @@
 			)
 		)
 		(pin "CAN{2+ 2-}" input
-			(at 176.53 116.84 0)
+			(at 176.53 124.46 0)
 			(uuid "2f887101-80a1-40cc-af15-f3c4ec99ffa7")
 			(effects
 				(font

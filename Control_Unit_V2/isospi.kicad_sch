@@ -3171,6 +3171,26 @@
 		)
 		(uuid "fc3967da-0265-485c-b80d-c352a8404595")
 	)
+	(label "OUTPUT_isoSPI.D+"
+		(at 228.6 120.65 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "032f09ee-9f8b-4f1d-85e4-ae00b04d39a6")
+	)
+	(label "INPUT_isoSPI.D-"
+		(at 228.6 118.11 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "188c127e-6be6-4edd-824e-a3920d6e4a68")
+	)
 	(label "SPI2.MISO"
 		(at 246.38 40.64 180)
 		(effects
@@ -3181,26 +3201,6 @@
 		)
 		(uuid "1a136cbc-8b77-4e4a-8e8a-7e4c84ba9cef")
 	)
-	(label "OUTPUT_isoSPI.D+"
-		(at 228.6 115.57 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "1ce30e45-d39e-4402-b007-495f12850429")
-	)
-	(label "INPUT_isoSPI.D+"
-		(at 228.6 120.65 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "22e7d276-c8d7-433a-b0a4-829bdd30ed1e")
-	)
 	(label "isoSPI.D+"
 		(at 153.67 67.31 0)
 		(effects
@@ -3210,16 +3210,6 @@
 			(justify left bottom)
 		)
 		(uuid "2ca5f662-e6b8-471b-a015-a37a73a86189")
-	)
-	(label "INPUT_isoSPI.D-"
-		(at 228.6 123.19 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "3538b546-ad11-4ad5-8dcd-00f01f965162")
 	)
 	(label "SPI2.SCK"
 		(at 71.12 66.04 0)
@@ -3240,6 +3230,16 @@
 			(justify left bottom)
 		)
 		(uuid "441bc8cb-6dc8-4acb-a62c-2e93528af917")
+	)
+	(label "INPUT_isoSPI.D+"
+		(at 228.6 115.57 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4aef80b9-f903-49a0-8949-9aabf8b55287")
 	)
 	(label "isoSPI_2.D+"
 		(at 142.24 120.65 0)
@@ -3302,16 +3302,6 @@
 		(uuid "9eec6ad4-780f-4688-8d82-109362bda766")
 	)
 	(label "OUTPUT_isoSPI.D-"
-		(at 228.6 118.11 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "a3fd4bd7-3001-4919-be18-ca4851ecb80a")
-	)
-	(label "OUTPUT_isoSPI.D-"
 		(at 256.54 107.95 180)
 		(effects
 			(font
@@ -3330,6 +3320,16 @@
 			(justify left bottom)
 		)
 		(uuid "cef87e3c-ae48-454b-baba-608c645da271")
+	)
+	(label "OUTPUT_isoSPI.D-"
+		(at 228.6 123.19 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d11c5a77-bcf2-4750-9065-fbf645472187")
 	)
 	(label "SPI2.MOSI"
 		(at 71.12 60.96 0)

@@ -1999,6 +1999,17 @@
 		)
 		(uuid "874b6c9b-649e-425e-b55e-350ee82a10be")
 	)
+	(hierarchical_label "CAN{3+ 3-}"
+		(shape input)
+		(at 13.4508 0.8096 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "8a79da54-ae81-46d4-ac29-0f0346d69db5")
+	)
 	(hierarchical_label "CAN2_TX"
 		(shape input)
 		(at 123.19 99.06 180)
