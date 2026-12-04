@@ -5272,6 +5272,16 @@
 	)
 	(wire
 		(pts
+			(xy 151.13 121.92) (xy 116.84 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "04434d99-c869-4eb5-86e4-8b3bc1f5f80a")
+	)
+	(wire
+		(pts
 			(xy 144.78 26.67) (xy 144.78 27.94)
 		)
 		(stroke
@@ -5499,6 +5509,16 @@
 			(type default)
 		)
 		(uuid "36066c5b-ec08-4943-8f97-b77fe389c3c0")
+	)
+	(wire
+		(pts
+			(xy 106.68 124.46) (xy 106.68 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "37289632-e16b-424f-9769-f5cf24b08727")
 	)
 	(wire
 		(pts
@@ -5782,6 +5802,16 @@
 	)
 	(wire
 		(pts
+			(xy 106.68 123.19) (xy 116.84 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6792acc5-384e-4150-87ad-9c1f026e4034")
+	)
+	(wire
+		(pts
 			(xy 62.23 90.17) (xy 71.12 90.17)
 		)
 		(stroke
@@ -5829,16 +5859,6 @@
 			(type default)
 		)
 		(uuid "7f217e32-8888-40d8-9a53-e049256fc8e5")
-	)
-	(wire
-		(pts
-			(xy 106.68 125.73) (xy 151.13 125.73)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7f4d0138-3c9c-4935-971d-91921170c527")
 	)
 	(wire
 		(pts
@@ -5929,16 +5949,6 @@
 			(type default)
 		)
 		(uuid "90165efe-8eb0-40d4-b997-c629467065ce")
-	)
-	(wire
-		(pts
-			(xy 106.68 123.19) (xy 151.13 123.19)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "90208176-0024-42f0-8005-25d0dc7eb62c")
 	)
 	(wire
 		(pts
@@ -6182,6 +6192,16 @@
 	)
 	(wire
 		(pts
+			(xy 116.84 121.92) (xy 116.84 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b5ac1ddb-d36e-4fd4-8580-25500866eeaf")
+	)
+	(wire
+		(pts
 			(xy 45.72 137.16) (xy 36.83 137.16)
 		)
 		(stroke
@@ -6209,6 +6229,16 @@
 			(type default)
 		)
 		(uuid "bb8ebd23-0e22-428c-a740-c6c98d838ea6")
+	)
+	(wire
+		(pts
+			(xy 151.13 124.46) (xy 106.68 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "be2db974-90d0-44db-8010-2b614d4b71a1")
 	)
 	(wire
 		(pts
@@ -12274,7 +12304,7 @@
 			)
 		)
 		(pin "CAN1_RX" input
-			(at 151.13 125.73 180)
+			(at 151.13 121.92 180)
 			(uuid "873e1903-bd03-40e9-8caa-24ff2d866138")
 			(effects
 				(font
@@ -12284,7 +12314,7 @@
 			)
 		)
 		(pin "CAN1_TX" input
-			(at 151.13 123.19 180)
+			(at 151.13 124.46 180)
 			(uuid "6c3a10b7-e6d7-4a81-8816-4c922accc663")
 			(effects
 				(font

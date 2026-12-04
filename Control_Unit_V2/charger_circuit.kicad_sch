@@ -3456,7 +3456,8 @@
 	)
 	(symbol
 		(lib_id "Transistor_FET:2N7002")
-		(at 64.77 81.28 180)
+		(at 64.77 81.28 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3464,10 +3465,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "7db9a000-c60d-417b-b9ca-701fc1e76652")
 		(property "Reference" "Q1101"
-			(at 58.42 80.0099 0)
+			(at 58.42 82.5501 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3478,7 +3478,7 @@
 			)
 		)
 		(property "Value" "2N7002"
-			(at 58.42 82.5499 0)
+			(at 58.42 80.0101 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3489,7 +3489,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 59.69 79.375 0)
+			(at 59.69 83.185 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3502,7 +3502,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/NDS7002A-D.PDF"
-			(at 59.69 77.47 0)
+			(at 59.69 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
